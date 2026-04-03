@@ -1,0 +1,125 @@
+ /* ================= GLOBAL ================= */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  text-align: center;
+  transition: background 0.5s ease;
+}
+
+/* ================= LAYOUT ================= */
+.container {
+  padding: 20px;
+}
+
+/* ================= SEARCH ================= */
+.search-box {
+  margin-bottom: 15px;
+}
+
+.search-box input {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  width: 200px;
+  outline: none;
+}
+
+.search-box button {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: #ff9800;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #e68900;
+}
+
+/* ================= BUTTON ================= */
+button {
+  margin: 5px;
+}
+
+/* ================= CARD ================= */
+.card {
+  background: rgba(255, 255, 255, 0.2);
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 20px;
+  width: 300px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+
+/* ================= FORECAST ================= */
+.forecast {
+  display: flex;
+  overflow-x: auto;
+  padding: 10px;
+}
+
+.forecast::-webkit-scrollbar {
+  height: 6px;
+}
+
+.forecast::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.4);
+  border-radius: 10px;
+}
+
+.forecast div {
+  min-width: 80px;
+  margin: 10px;
+  padding: 10px;
+  background: rgba(0,0,0,0.3);
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+
+.forecast div:hover {
+  transform: scale(1.1);
+}
+
+/* ================= MAP ================= */
+#map {
+  height: 300px;
+  margin-top: 20px;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+/* ================= DARK MODE ================= */
+.dark {
+  background: linear-gradient(to right, #141e30, #243b55);
+}
+
+/* ================= TEXT ================= */
+h1 {
+  font-size: 28px;
+}
+
+h2 {
+  margin: 10px 0;
+}
+
+p {
+  margin: 5px 0;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 500px) {
+  .card {
+    width: 90%;
+  }
+
+  .search-box input {
+    width: 140px;
+  }
+}
